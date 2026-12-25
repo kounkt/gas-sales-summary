@@ -1,0 +1,8 @@
+{
+  "name": "gas-sales-summary",
+  "version": "1.0.0",
+  "private": true,
+  "description": "書き方がばらばらな店ごとの売上表を、1枚の集計表にまとめる Google Apps Script",
+  "license": "MIT",
+  "scripts": { "test": "node --test tests/core.test.js tests/main.test.js" }
+}
